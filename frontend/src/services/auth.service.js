@@ -1,6 +1,6 @@
 import httpService from "./http.service";
 import {config} from '../../src/config'; // Preguntar especificación de la ruta no encontrada de config
-import modalDialog from "./localidades/ModalDialog";
+import modalDialog from "./ModalDialog";
 
 
 const login = async (usuario, clave, navigateToComponent) => {
