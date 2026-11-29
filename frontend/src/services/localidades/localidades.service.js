@@ -1,6 +1,9 @@
 import axios from "axios";
 
-const urlResource = "http://localhost:4000/api/localidades";
+import axios from "axios";
+import { config } from "../../config";
+
+const urlResource = config.urlServidor + "/api/localidades";
 
 async function Buscar(Nombre_Localidad, Activo, Pagina) {
   const resp = await axios.get(urlResource, {
