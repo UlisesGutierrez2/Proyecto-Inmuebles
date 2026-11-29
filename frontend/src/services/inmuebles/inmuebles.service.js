@@ -1,6 +1,4 @@
 import axios from "axios";
-
-import axios from "axios";
 import { config } from "../../config";
 
 const urlResource = config.urlServidor + "/api/inmuebles";
