@@ -1,5 +1,5 @@
 import axios from "axios";
-import modalService from "./localidades/ModalDialog";
+import modalService from "./ModalDialog";
 
 
 const httpService = axios.create({
